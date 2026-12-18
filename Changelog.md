@@ -4,6 +4,7 @@
 - The first deployment point at FORTH (15 November 2025) is included just for reference.
 - Deployments are listed newest first. HDT stands for Heritage Digital Twin.
 - Current KBMS-API link: https://echoes-kb-api-route-echoes-graphs-production.apps.dcw1.paas.psnc.pl/swagger-ui/index.html
+- **Sandbox** API (isolated environment just for testing): https://sandbox-echoes-kb-api-route-echoes-graphs-staging.apps.dcw1.paas.psnc.pl/swagger-ui/index.html
  
 ## 27 Nov 2026 – Portfolio services
  
